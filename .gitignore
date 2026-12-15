@@ -1,0 +1,15 @@
+# Quartus 编译产物
+db/
+incremental_db/
+output_files/
+simulation/
+*.qws
+*.rpt
+*.summary
+*.smsg
+*.jdi
+*.pin
+*.done
+*.qws
+*.bak
+*.counter_bak
